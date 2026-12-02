@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2nd Grade Spelling Stars – All Weeks</title>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fff8ec;--ink:#2b2a33;--muted:#6b6878;--blue:#3a7bd5;--blue-d:#2c62ad;--line:#efe3cc;--purple:#8a5cd6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Andika","Trebuchet MS",system-ui,sans-serif;padding:20px 14px 40px}
+  .wrap{max-width:620px;margin:0 auto}
+  h1{text-align:center;font-size:2rem;margin:4px 0 4px}
+  .sub{text-align:center;color:var(--muted);margin-bottom:22px}
+  .label{font-size:1rem;font-weight:700;color:var(--purple);text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px 4px}
+  a.current{display:block;text-decoration:none;color:#fff;background:var(--blue);border-radius:24px;padding:22px 20px;
+    box-shadow:0 5px 0 var(--blue-d);text-align:center}
+  a.current .wk{font-size:1.7rem;font-weight:700}
+  a.current .words{font-size:1.05rem;opacity:.92;margin-top:6px}
+  a.current .go{display:inline-block;margin-top:12px;background:#fff;color:var(--blue);border-radius:999px;padding:8px 20px;font-weight:700}
+  h2{font-size:1.4rem;margin:34px 0 10px 4px}
+  ul{list-style:none;margin:0;padding:0}
+  li a{display:block;text-decoration:none;color:var(--ink);background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:10px;box-shadow:0 3px 0 var(--line)}
+  li a b{font-size:1.2rem}
+  li a span{display:block;color:var(--muted);font-size:.98rem;margin-top:3px}
+  .empty{color:var(--muted);background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 3px 0 var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>⭐ 2nd Grade Spelling Stars ⭐</h1>
+  <div class="sub">Practice games and a spelling test for each week’s words</div>
+
+  <div class="label">This week</div>
+  <a class="current" href="weeks/2026-11-16.html">
+    <div class="wk">Week of Nov 16</div>
+    <div class="words">Silent letters: wrench, wrist, numb, scent, scissors, sign, gnome, climb, wrong, knife · Heart words: after, one, warm, your</div>
+    <div class="go">Start practicing ▶</div>
+  </a>
+
+  <h2>Previous Spelling Words</h2>
+  <!-- PREVIOUS: newest first -->
+  <ul id="previous"></ul>
+  <div class="empty" id="none">No previous weeks yet. Older lists will show up here.</div>
+</div>
+<script>
+  if (document.querySelectorAll('#previous li').length) document.getElementById('none').style.display='none';
+</script>
+</body>
+</html>
